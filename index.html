@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HuygenSync: privacy</title>
+    <meta name="description" content="What HuygenSync does with your sound, microphone and screen, and the little that ever leaves your home." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#04050D" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <style>
+      @font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+      :root { color-scheme: dark; }
+      body { margin: 0; background: #04050d; color: #eeeefb; font: 400 1.0625rem/1.6 "Bricolage Grotesque", system-ui, sans-serif; }
+      header, main { max-width: 42rem; margin-inline: auto; padding-inline: 1.5rem; }
+      header { padding-top: 1.75rem; } main { padding-block: 3.5rem 6rem; }
+      a { color: #b9bcf0; } .name { color: inherit; font-weight: 700; font-size: 1.35rem; text-decoration: none; }
+      h1 { margin: 0; font-size: clamp(2.75rem, 10vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
+      h2 { margin: 3rem 0 0.5rem; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.02em; }
+      p { margin-block: 0.9rem; } .lede { color: #9da0c6; font-size: 1.2rem; }
+      .skip { position: absolute; left: -99rem; } .skip:focus { left: 1rem; }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the text</a>
+    <header class="top"><a class="name" href="https://huygensync.chimaera-stairs.ts.net/">HuygenSync</a></header>
+    <main id="main">
+      <section class="plain">
+        <h1>Privacy</h1>
+        <p class="lede">HuygenSync works inside your home. There is no account, no advertising and no tracking.</p>
+        <h2>Stays at home</h2>
+        <p><b>Your computer's sound</b> is caught to be played on the speakers you chose. It goes to those speakers, and to your TV or phone over your own network when you use them. It is kept only if you press Record, as a file on your computer.</p>
+        <p><b>The microphone</b> is used only while you line up speakers. HuygenSync listens for its own test sounds and works out when each speaker plays. That recording is not kept and not sent to me.</p>
+        <p><b>Your screen</b> is captured only while you show it on a TV, and goes straight to that TV over your own network.</p>
+        <p><b>Your settings</b>, the names of your speakers and a daily log are kept on your computer. Removing them is a matter of deleting the HuygenSync folder in your user data.</p>
+        <h2>Can leave it</h2>
+        <p><b>The daily log, only if you say yes</b> under Settings, Help fix bugs. Before it is sent, speakers' addresses become short made-up names, and network addresses and home folders are taken out. It travels encrypted to the HuygenSync server with a random number for your installation, not your name. You can turn it off at any time.</p>
+        <p><b>Looking for a newer version</b>, where the app does that itself: it asks the HuygenSync server for the latest version. The server sees your internet address, as any website does.</p>
+        <p><b>Feedback</b>, when you write some: what you typed, what you chose to attach, and your email address if you gave one for a reply.</p>
+        <p>None of it is sold or passed on. If you got HuygenSync from Microsoft's store, Microsoft handles that download under its own privacy statement.</p>
+        <h2>Ask, or have something deleted</h2>
+        <p>Write through the <a class="txt" href="https://huygensync.chimaera-stairs.ts.net/#feedback">feedback form</a>. To have shared logs deleted, say on which days you shared them and from which kind of computer.</p>
+        <p>Last changed on 24 December 2026.</p>
+      </section>
+    </main>
+  </body>
+</html>
